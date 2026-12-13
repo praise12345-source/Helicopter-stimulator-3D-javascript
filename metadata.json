@@ -1,0 +1,6 @@
+{
+  "name": "HeliForge 3D",
+  "description": "Interactive 3D realistic helicopter designer and flight simulator combining rescue, tactical gunship, and utility rotorcraft engineering.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
